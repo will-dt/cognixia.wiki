@@ -21,7 +21,7 @@
 * use the git push -u origin branch name
 
 5. Demonstrating git fetch and git pull
-use git fetch to get any changes without merging branches
-use git pull to get any changes with merging branches
+* use git fetch to get any changes without merging branches
+* use git pull to get any changes with merging branches
  
 
